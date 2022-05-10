@@ -12,5 +12,14 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 
 # Technical
 * Frontend
+
+![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/56545080/167576533-6ba0cf76-b55c-4032-bc74-b932e2272ac8.png)
+
 * Backend
+
+![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/56545080/167577275-4207612c-2552-4596-ac28-28e3e5f04ffd.png)
+
 * Database
+
+![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/56545080/167577530-9538b7f1-41e8-4e18-a1ef-6324220fb3b3.png)
+
