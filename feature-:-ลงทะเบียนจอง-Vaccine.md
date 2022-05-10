@@ -7,9 +7,6 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 * ShowInfo page เป็นหน้าที่แสดงข้อมูลประวัติของ user เพื่อทำการลงทะเบียนวัคซีน
 * Finish page เป็นหน้าที่ยืนยันการลงทะเบียนสำเร็จ
 
-# Project management tool
-[Trello](https://trello.com/b/DdoijDj4/project-management)
-
 # Technical
 * Frontend
 
@@ -41,6 +38,9 @@ Response Status 200 :
 * Database
 
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/56545080/167578294-ec59ee3b-44ec-4148-9254-b92a55f61bd2.png)
+
+# Project management tool
+[Trello](https://trello.com/b/DdoijDj4/project-management)
 
 * Acceptance test
 [Acceptance test](https://docs.google.com/spreadsheets/d/1YvjNlfqSXdotqoXTz3-LIyVIaWpMlM00-mIvulNiH9Q/edit?usp=sharing)
