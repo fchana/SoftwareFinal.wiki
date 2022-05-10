@@ -10,7 +10,7 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 # Project management tool
 [github](github.com)
 
-#Technical
-Frontend
-Backend
-Database
+# Technical
+* Frontend
+* Backend
+* Database
