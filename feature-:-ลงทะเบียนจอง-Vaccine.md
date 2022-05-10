@@ -25,6 +25,17 @@ request
 endpoint : user/signup
 body{
 "uid" : 124xxxxxxxx00
+}
+
+Response Status 200:
+[
+{
+"name": "นาย ชนาธิป อมรชีวศิลปกุล"
+"vaccine" : "2"
+"birthday" : "11-19-2000"
+},
+...
+]
 ```
 
 * Database
