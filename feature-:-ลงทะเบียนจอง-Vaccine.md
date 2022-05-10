@@ -42,5 +42,5 @@ Response Status 200 :
 # Project management tool
 [Trello](https://trello.com/b/DdoijDj4/project-management)
 
-* Acceptance test
+# Acceptance test
 [Acceptance test](https://docs.google.com/spreadsheets/d/1YvjNlfqSXdotqoXTz3-LIyVIaWpMlM00-mIvulNiH9Q/edit?usp=sharing)
