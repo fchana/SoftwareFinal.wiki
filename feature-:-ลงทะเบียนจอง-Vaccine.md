@@ -17,9 +17,18 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 
 * Backend
 
-![Untitled Diagram drawio (3)](https://user-images.githubusercontent.com/56545080/167577275-4207612c-2552-4596-ac28-28e3e5f04ffd.png)
+![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/56545080/167578270-ddc6e00b-4d6f-46be-9eae-cadfcb50275b.png)
+
+> Api design
+```
+request
+endpoint : user/signup
+body{
+"uid" : 124xxxxxxxx00
+```
 
 * Database
 
-![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/56545080/167577530-9538b7f1-41e8-4e18-a1ef-6324220fb3b3.png)
+![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/56545080/167578294-ec59ee3b-44ec-4148-9254-b92a55f61bd2.png)
+
 
