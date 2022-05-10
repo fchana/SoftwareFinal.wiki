@@ -1,1 +1,1 @@
-Welcome to the SoftwareFinal wiki!
+feature ที่ user ใช้ลงทะเบียนเพื่อจองวัคซีน
