@@ -8,11 +8,11 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 * Finish page เป็นหน้าที่ยืนยันการลงทะเบียนสำเร็จ
 
 # Technical
-* Frontend
+> Frontend
 
 ![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/56545080/167576533-6ba0cf76-b55c-4032-bc74-b932e2272ac8.png)
 
-* Backend
+> Backend
 
 ![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/56545080/167578270-ddc6e00b-4d6f-46be-9eae-cadfcb50275b.png)
 
@@ -35,7 +35,7 @@ Response Status 200 :
 ]
 ```
 
-* Database
+> Database
 
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/56545080/167578294-ec59ee3b-44ec-4148-9254-b92a55f61bd2.png)
 
