@@ -27,7 +27,7 @@ body{
 "uid" : 124xxxxxxxx00
 }
 
-Response Status 200:
+Response Status 200 :
 [
 {
 "name": "นาย ชนาธิป อมรชีวศิลปกุล"
