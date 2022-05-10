@@ -42,4 +42,5 @@ Response Status 200 :
 
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/56545080/167578294-ec59ee3b-44ec-4148-9254-b92a55f61bd2.png)
 
-
+* Acceptance test
+[Acceptance test](https://docs.google.com/spreadsheets/d/1YvjNlfqSXdotqoXTz3-LIyVIaWpMlM00-mIvulNiH9Q/edit?usp=sharing)
