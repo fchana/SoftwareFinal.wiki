@@ -8,7 +8,7 @@ feature ที่ user ใช้ลงทะเบียนเพื่อจอ
 * Finish page เป็นหน้าที่ยืนยันการลงทะเบียนสำเร็จ
 
 # Project management tool
-[github](github.com)
+[Trello](https://trello.com/b/DdoijDj4/project-management)
 
 # Technical
 * Frontend
